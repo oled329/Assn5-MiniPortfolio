@@ -1,0 +1,26 @@
+Some Examples of Python Commands:
+
+print() - prints string or variable
+int() - converts to integer
+for - repeats code a number of times in a collection of items
+while - continuous loop until it is deliberately broken
+break - breaks while loop
+if - conditional statement (if this, then that)
+len() - length of list
+"a" - appends to a file
+pickle.load(file) - retrieves objects saved in a .pkl file
+random.ranrange(1, 7) - random number selected from a range 
+% - modulo - remainder for division
+:= - assigns value to a variable while using it in an expression
+
+
+Tips for writing good code:
+
+- Write pseudocode and plan before you write
+- Divide up functions for readability and organization
+- Try to utilize loops and statements as much as you can
+- Try to concatenate functions, but do not make them too nested (do not exceed three functions written on one line!)
+- Avoid nesting loops (this can get confusing when you're not careful!)
+- Give good names for variables that give some context - leave comments when needed too.
+- Experiment 
+- Practice!!!

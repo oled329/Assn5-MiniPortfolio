@@ -14,3 +14,5 @@ How to Clone - The Git command for cloning a repository:
 git clone https://github.com/username/repositoryName.git (HTTPS)
 or
 git clone git@github.com:username/repositoryName.git (SSH)
+
+I cloned my repository and moved it into a folder called cloned-folder, and moved it into the folder with the mv command. Confirmed it works.
