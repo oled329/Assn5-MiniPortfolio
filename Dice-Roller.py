@@ -5,7 +5,7 @@ def rollDye1():
     dye1 = random.randint(1, 6)
     return dye1
 def rollDye2():
-    dye2 = random.randin(1, 6)
+    dye2 = random.randint(1, 6)
     return dye2
 def total(dye1, dye2):
     rollsTotal = dye1 + dye2
@@ -29,7 +29,7 @@ def main():
             print("Boxcars!")
         print()
         rollAgain = input("Roll again? (y/n): ")
-        if rollAgain.lower() != "y"
+        if rollAgain.lower() != "y":
             break
     print("Bye now!")
 
